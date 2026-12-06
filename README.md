@@ -45,6 +45,8 @@ Stack de tecnologias: HTML, CSS y JavaScript
 - Dayana Carolina Ovalle Ninco · Universidad Católica de Colombia
 - Juan Sebastian Lozano Calderon · Universidad Católica de Colombia
 
+Docente: Hellien Parra Riveros - Formulacion y evaluacion de proyectos 2026-3
+
 ## Créditos de terceros
 
 - [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) © Kazuhiko Arase, licencia MIT. “QR Code” es marca registrada de DENSO WAVE INCORPORATED.
