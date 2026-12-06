@@ -438,11 +438,8 @@
     });
 
     $("#profileGrid").addEventListener("click", (e) => {
-<<<<<<< HEAD
       const game = e.target.closest("[data-game]");
       if (game) { e.stopPropagation(); openGame(game.dataset.game); return; }
-=======
->>>>>>> 10368cfc36d1c99a78e5a33854e75b2954a1b6fe
       const qrBtn = e.target.closest("[data-qr-open]");
       const card = e.target.closest("[data-profile]");
       if (qrBtn) { e.stopPropagation(); openProfile(qrBtn.dataset.qrOpen, true); return; }
@@ -475,10 +472,7 @@
             <img src="${p.image}" alt="${escapeHtml(p.name)}" loading="lazy" />
             <span class="profile-tag">${tags}</span>
             ${qrBtn}
-<<<<<<< HEAD
             ${p.activity ? `<button type="button" class="card-play" data-game="${p.id}" aria-label="Jugar: ${escapeHtml(p.activity.title)}">${icon("play")} Juega con ${escapeHtml(p.shortName.split(" ")[0])}</button>` : ""}
-=======
->>>>>>> 10368cfc36d1c99a78e5a33854e75b2954a1b6fe
           </div>
           <div class="profile-copy">
             <small>${escapeHtml(p.badge)}</small>
@@ -537,14 +531,11 @@
       <div class="modal-content">
         <ul class="highlights">${(p.highlights || []).map((h) => `<li>${icon("spark")}${escapeHtml(h)}</li>`).join("")}</ul>
         ${p.linkedin ? `<div id="profileQr">${qrBlock(p, true)}</div>` : ""}
-<<<<<<< HEAD
         ${p.activity ? `<div class="activity-block">
           <span class="activity-emoji" aria-hidden="true">${p.activity.emoji}</span>
           <div><small>ANIMACIÓN INTERACTIVA</small><b>${escapeHtml(p.activity.title)}</b><p>${escapeHtml(p.activity.description)}</p></div>
           <button type="button" class="button primary" data-game="${p.id}">${icon("play")} Jugar ahora</button>
         </div>` : ""}
-=======
->>>>>>> 10368cfc36d1c99a78e5a33854e75b2954a1b6fe
         ${p.bio.map((b) => `<p>${escapeHtml(b)}</p>`).join("")}
         ${(p.sections || []).map((s) => `<details class="accordion"><summary>${escapeHtml(s.title)}</summary><p>${escapeHtml(s.text)}</p></details>`).join("")}
         ${p.awards ? `<h4>Reconocimientos</h4><ul class="awards">${p.awards.map((a) => `<li>${icon("check")}${escapeHtml(a)}</li>`).join("")}</ul>` : ""}
@@ -568,7 +559,6 @@
     }
   }
 
-<<<<<<< HEAD
   /* =========================================================
    * Animaciones interactivas (carpeta /animaciones)
    * ======================================================= */
@@ -589,8 +579,6 @@
     if (!dlg.open) dlg.showModal();
   }
 
-=======
->>>>>>> 10368cfc36d1c99a78e5a33854e75b2954a1b6fe
   function initDialogs() {
     $$("dialog.modal").forEach((dlg) => {
       dlg.addEventListener("click", (e) => {
@@ -601,14 +589,10 @@
         if (dlg.id === "profileDialog" && location.hash.startsWith("#perfil-")) history.replaceState(null, "", location.pathname + location.search);
       });
     });
-<<<<<<< HEAD
     $("#gameDialog").addEventListener("close", () => { $("#gameFrame").src = "about:blank"; });
     profileDialog().addEventListener("click", (e) => {
       const game = e.target.closest("[data-game]");
       if (game) { openGame(game.dataset.game); return; }
-=======
-    profileDialog().addEventListener("click", (e) => {
->>>>>>> 10368cfc36d1c99a78e5a33854e75b2954a1b6fe
       const nav = e.target.closest("[data-profile-nav]");
       if (nav) openProfile(nav.dataset.profileNav);
     });
@@ -789,13 +773,10 @@
       )
       .join("");
 
-<<<<<<< HEAD
     if (DATA.course) {
       $("#courseNote").innerHTML = `Docente: <b>${escapeHtml(DATA.course.teacher)}</b> · ${escapeHtml(DATA.course.name)} · ${escapeHtml(DATA.course.period)}`;
     }
 
-=======
->>>>>>> 10368cfc36d1c99a78e5a33854e75b2954a1b6fe
     const logo = $("#uniLogo");
     const useFallback = () => {
       if (logo.dataset.fallback && !logo.src.endsWith(logo.dataset.fallback)) logo.src = logo.dataset.fallback;

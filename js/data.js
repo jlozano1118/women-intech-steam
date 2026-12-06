@@ -16,7 +16,6 @@ window.SITE_DATA = {
   },
 
   /* Autores del proyecto: reemplaza los nombres y enlaces. */
-<<<<<<< HEAD
   /* Docente del curso (se muestra en la sección Autores). */
   course: {
     teacher: "Hellien Parra Riveros",
@@ -24,32 +23,20 @@ window.SITE_DATA = {
     period: "2026-3",
   },
 
-=======
->>>>>>> 10368cfc36d1c99a78e5a33854e75b2954a1b6fe
   authors: [
     {
       name: "Juan Sebastian Lozano Calderon",
       role: "Autor · Estudiante de Ingeniería",
       institution: "Universidad Católica de Colombia",
-<<<<<<< HEAD
       initials: "JL",
       linkedin: "",
       github: "",
-=======
-      initials: "A1",
-      linkedin: "",
-      github: "",   
->>>>>>> 10368cfc36d1c99a78e5a33854e75b2954a1b6fe
     },
     {
       name: "Dayana Carolina Ovalle Ninco",
       role: "Autora · Estudiante de Ingeniería",
       institution: "Universidad Católica de Colombia",
-<<<<<<< HEAD
       initials: "DO",
-=======
-      initials: "A2",
->>>>>>> 10368cfc36d1c99a78e5a33854e75b2954a1b6fe
       linkedin: "",
       github: "",
     },
@@ -173,23 +160,17 @@ window.SITE_DATA = {
       image: "assets/img/women/ada-lovelace.jpg",
       accent: "#ffbf4b",
       historic: true,
-<<<<<<< HEAD
       activity: {
         title: "La aventura de los números de Bernoulli",
         description: "Animación interactiva para niñas: Ada te guía para descubrir los mismos números que calculó su algoritmo de 1843.",
         url: "animaciones/bernoulli/index.html",
         emoji: "🧪",
       },
-=======
->>>>>>> 10368cfc36d1c99a78e5a33854e75b2954a1b6fe
       highlights: ["Escribió el primer algoritmo pensado para una máquina", "Trabajó con la Máquina Analítica de Babbage", "Visionaria de la computación general"],
       skills: ["Pensamiento lógico", "Creatividad", "Visión de futuro", "Pensamiento interdisciplinario"],
       bio: [
         "Matemática británica del siglo XIX, una de las primeras personas en reconocer que una máquina podía procesar algo más que números. Trabajó con la Máquina Analítica de Charles Babbage y escribió un algoritmo destinado a ser ejecutado por ella, por lo que suele ser reconocida como la primera programadora de la historia.",
-<<<<<<< HEAD
         "En 1843, en la Nota G de sus notas sobre la Máquina Analítica, describió paso a paso cómo la máquina podría calcular los números de Bernoulli: uno de los primeros programas de la historia.",
-=======
->>>>>>> 10368cfc36d1c99a78e5a33854e75b2954a1b6fe
         "Anticipó conceptos fundamentales para la ingeniería de software: algoritmos, instrucciones para máquinas y la idea de que los computadores podrían manipular información de diferentes formas.",
       ],
     },

@@ -2,12 +2,8 @@
 
 Sitio web interactivo (segunda iteración del prototipo de Figma) que invita a niñas y mujeres a descubrir su ruta en **Ciencia, Tecnología, Ingeniería, Arte y Matemáticas**, conocer a referentes de **Women in Tech® Colombia** y conectar con ellas en LinkedIn mediante **códigos QR funcionales**.
 
-<<<<<<< HEAD
 > Proyecto académico · Universidad Católica de Colombia. Women in Tech® es una marca de su organización; este sitio no es oficial.
 
-=======
-> Proyecto académico · Universidad Católica de Colombia. Women in Tech® 
->>>>>>> 10368cfc36d1c99a78e5a33854e75b2954a1b6fe
 ## ✨ Funcionalidades
 
 - **QR reales y clicables**: cada referente tiene un QR generado en el navegador que lleva a su LinkedIn. Se puede escanear, hacer clic, copiar el enlace o descargarlo en PNG (con nombre) para pósters.
@@ -16,10 +12,7 @@ Sitio web interactivo (segunda iteración del prototipo de Figma) que invita a n
 - **Historias**: filtros por área STEAM, búsqueda por nombre/rol/habilidad, ventana de perfil con logros, acordeones, fuentes y navegación con flechas ← →.
 - **Enlaces directos a perfiles**: `index.html#perfil-giovanna`, `#perfil-solangie`, `#perfil-patricia`, `#perfil-juliana`.
 - **Meta 2030** animada, cuenta regresiva de días y botón “Me sumo” (guardado local) con confeti.
-<<<<<<< HEAD
 - **Animación interactiva con Ada Lovelace**: “La aventura de los números de Bernoulli”, para niñas, se abre desde la tarjeta y el perfil de Ada (carpeta `animaciones/`).
-=======
->>>>>>> 10368cfc36d1c99a78e5a33854e75b2954a1b6fe
 - Carrusel de referentes, pestañas STEAM accesibles con teclado, chat animado, animaciones al hacer scroll.
 - **Modo claro/oscuro**, diseño responsive, barra de progreso de lectura, botón volver arriba.
 - Accesibilidad: HTML semántico, `<dialog>` nativo (Esc para cerrar), foco visible, enlace “Saltar al contenido”, respeta `prefers-reduced-motion`.
@@ -31,11 +24,8 @@ women-intech-steam/
 ├── index.html                 # Estructura (llama al CSS con <link> y al JS con <script>)
 ├── css/
 │   └── styles.css             # Estilos externos
-<<<<<<< HEAD
 ├── animaciones/               # Animaciones interactivas (cada una con su html, css y js)
 │   └── bernoulli/             # La aventura de los números de Bernoulli con Ada Lovelace
-=======
->>>>>>> 10368cfc36d1c99a78e5a33854e75b2954a1b6fe
 ├── js/
 │   ├── data.js                # CONTENIDO: perfiles, autores, quiz, enlaces
 │   ├── app.js                 # Lógica e interactividad
