@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>¡La aventura de los números de Bernoulli! · con Ada Lovelace</title>
+    <meta name="description" content="Animación interactiva para niñas: descubre los números de Bernoulli de la mano de Ada Lovelace." />
+    <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&display=swap" />
+    <link rel="stylesheet" href="css/bernoulli.css" />
+  </head>
+  <body>
+    <div class="bg" id="bg" aria-hidden="true"></div>
+
+    <main>
+      <div class="top">
+        <a class="back" href="../../index.html#perfil-ada">← <span>Volver a la página</span></a>
+        <div class="bar" role="progressbar" aria-label="Progreso" aria-valuemin="0" aria-valuemax="100"><b id="pb"></b></div>
+        <div class="badges" id="bd" aria-live="polite"></div>
+      </div>
+
+      <!-- Guía: Ada Lovelace (SVG con estados happy / oops / think) -->
+      <div class="guide">
+        <svg id="mas" class="happy" viewBox="0 0 120 130" role="img" aria-label="Ada Lovelace, tu guía">
+          <!-- Cabello de atrás y rizos laterales -->
+          <ellipse cx="60" cy="62" rx="44" ry="44" fill="#4a2c2a"/>
+          <circle cx="19" cy="74" r="10" fill="#4a2c2a"/><circle cx="101" cy="74" r="10" fill="#4a2c2a"/>
+          <circle cx="20" cy="90" r="9" fill="#5a3632"/><circle cx="100" cy="90" r="9" fill="#5a3632"/>
+          <!-- Moño con cinta -->
+          <circle cx="60" cy="17" r="13" fill="#4a2c2a"/>
+          <path d="M47 24q13 7 26 0" stroke="#7357e8" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <!-- Vestido victoriano con cuello de encaje -->
+          <path d="M18 130q2-30 42-31q40 1 42 31z" fill="#7357e8"/>
+          <path d="M38 103q4 9 11 4q5 8 11 1q6 7 11-1q7 5 11-4q-11-6-22-6q-11 0-22 6z" fill="#fff"/>
+          <circle cx="60" cy="114" r="5" fill="#ffc800" stroke="#e0a800" stroke-width="1.5"/>
+          <!-- Cuello y cara -->
+          <rect x="53" y="88" width="14" height="12" rx="5" fill="#f6cfb2"/>
+          <ellipse cx="60" cy="62" rx="31" ry="33" fill="#ffe0c7"/>
+          <!-- Flequillo con raya al medio -->
+          <path d="M28 60q0-34 32-36q32 2 32 36q-6-16-18-22q-8-5-14-12q-6 7-14 12q-12 6-18 22z" fill="#4a2c2a"/>
+          <!-- Cejas -->
+          <path d="M40 52q6-4 12-1M68 51q6-3 12 1" stroke="#4a2c2a" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+          <!-- Ojos (parpadean) -->
+          <ellipse cx="47" cy="64" rx="8" ry="9" fill="#fff"/><ellipse cx="73" cy="64" rx="8" ry="9" fill="#fff"/>
+          <g class="lid">
+            <circle cx="48" cy="65" r="5.5" fill="#2b3a42"/><circle cx="72" cy="65" r="5.5" fill="#2b3a42"/>
+            <circle cx="50" cy="63" r="1.8" fill="#fff"/><circle cx="74" cy="63" r="1.8" fill="#fff"/>
+          </g>
+          <path d="M39 59l-3-2M81 59l3-2" stroke="#2b3a42" stroke-width="2" stroke-linecap="round"/>
+          <!-- Mejillas -->
+          <circle cx="36" cy="77" r="6" fill="#ffb3c9" opacity=".8"/><circle cx="84" cy="77" r="6" fill="#ffb3c9" opacity=".8"/>
+          <!-- Bocas según el estado de ánimo -->
+          <path class="m m1" d="M50 79q10 12 20 0z" fill="#ff8fa3" stroke="#2b3a42" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+          <path class="m m2" d="M51 86q9-8 18 0" fill="none" stroke="#2b3a42" stroke-width="2.6" stroke-linecap="round"/>
+          <ellipse class="m m3" cx="60" cy="83" rx="4.5" ry="3.5" fill="#2b3a42"/>
+          <!-- Pluma para escribir algoritmos -->
+          <g transform="rotate(25 104 104)">
+            <path d="M104 86q9 10 2 30q-9-12-2-30z" fill="#fff" stroke="#b9a8ff" stroke-width="1.5"/>
+            <path d="M105 92v26" stroke="#7357e8" stroke-width="1.5"/>
+          </g>
+          <text x="98" y="22" text-anchor="middle" font-size="16">✨</text>
+        </svg>
+        <div class="bub" id="bub" aria-live="polite"></div>
+      </div>
+
+      <div id="st"></div>
+
+      <div class="nav">
+        <button class="btn alt" id="prev" type="button">← Atrás</button>
+        <button class="btn" id="next" type="button">Siguiente →</button>
+      </div>
+    </main>
+
+    <!-- Orden: utilidades matemáticas → contenido de las etapas → lógica -->
+    <script src="js/matematicas.js" defer></script>
+    <script src="js/etapas.js" defer></script>
+    <script src="js/app.js" defer></script>
+  </body>
+</html>
