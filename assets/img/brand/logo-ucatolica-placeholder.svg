@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 80" role="img" aria-label="Espacio para el logo de la Universidad Católica de Colombia">
+  <rect x="1" y="1" width="218" height="78" rx="12" fill="#f6f7fb" stroke="#b8bfd0" stroke-dasharray="6 5"/>
+  <g transform="translate(18 16)" fill="none" stroke="#7a849a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 2 4 12v4h40v-4Z"/><path d="M8 18v20M18 18v20M30 18v20M40 18v20M2 44h44"/>
+  </g>
+  <text x="80" y="36" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#4a5468">Logo institucional</text>
+  <text x="80" y="54" font-family="Arial, sans-serif" font-size="10" fill="#7a849a">logo-ucatolica.png</text>
+</svg>
